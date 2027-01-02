@@ -1,6 +1,6 @@
 {
   "name": "WeRemember",
-  "short_name": "Remember",
+  "short_name": "WeRemember",
   "description": "保质期提醒与说明书库",
   "start_url": "/",
   "scope": "/",
